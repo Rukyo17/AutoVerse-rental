@@ -3,7 +3,7 @@ window.AV = { async send(fields) {
             throw Error('Deploy to Netlify first');
         const response = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(fields).toString() });
         if (!response.ok)
-            throw Error('Submission failed');
+            throw Error('Netlify returned HTTP ' + response.status + '. Verify that form detection is enabled and redeploy the site.');
     }, read() {
         try {
             return JSON.parse(localStorage.getItem('av-history') || '[]');
