@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+        <meta content="AutoVerse automotive marketplace to buy and rent cars." name="description"/>
+        <title>AutoVerse | Rent</title>
+        <link href="style.css" rel="stylesheet"/>
+        <link href="booking.css" rel="stylesheet"/>
+    </head>
+    <body>
+        <div class="topline"></div>
+        <header class="header">
+            <div class="container nav">
+                <a class="logo" href="index.html">AUTO<span>VERSE</span></a>
+                <nav class="navlinks">
+                    <a class="" href="index.html">Home</a>
+                    <a class="" href="buy.html">Buy Cars</a>
+                    <a class="active" href="rent.html">Rent</a>
+                    <a class="" href="about.html">About</a>
+                    <a class="" href="contact.html">Contact</a>
+                    <a href="history.html">My bookings</a></nav>
+                <a class="nav-cta" href="buy.html">Explore cars ↗</a>
+            </div>
+        </header>
+        <main>
+            <section class="page-hero">
+                <div class="container"><span class="eyebrow">EXPERIENCE EVERY MILE</span>
+                    <h1 class="page-title">Exceptional cars.<br/><span class="gradient">Memorable journeys.</span></h1>
+                    <p class="lead">Explore premium rentals for special occasions, business trips and weekend escapes. Select your dates to estimate the cost.</p>
+                </div>
+            </section>
+            <section class="section" style="padding-top:20px">
+                <div class="container">
+                    <form class="searchbar">
+                        <div class="field">
+                            <label>Pickup location</label>
+                            <input placeholder="City or airport"/>
+                        </div>
+                        <div class="field">
+                            <label>Pickup date</label>
+                            <input type="date"/>
+                        </div>
+                        <div class="field">
+                            <label>Return date</label>
+                            <input type="date"/>
+                        </div>
+                        <button class="btn" type="button">Calculate rental estimates ↗</button>
+                    </form>
+                    <p id="rental-result" class="notice" role="status">Choose dates to estimate costs. Availability is not checked.</p>
+                    <div class="section-head" style="margin-top:42px">
+                        <div>
+                            <span class="eyebrow">THE RENTAL COLLECTION</span>
+                            <h2>Find your ideal rental</h2>
+                        </div>
+                    </div>
+                    <div class="panel rent-card">
+                        <img alt="BMW M4 Competition" src="images/bmw-m4-competition.webp"/>
+                        <div class="car-info">
+                            <span class="pill">PERFORMANCE</span>
+                            <h3>BMW M4 Competition</h3>
+                            <p class="muted">Automatic · 4 seats · Petrol</p>
+                            <div class="card-bottom">
+                                <div class="price">₹18,000 <span class="muted" style="font:400 .75rem Inter">/ day*</span>
+                                </div>
+                                <button class="btn small" data-book="rent" type="button">Rent Car ↗</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel rent-card" style="margin-top:17px">
+                        <img alt="Mclaren Gt" src="images/mclaren-gt.webp"/>
+                        <div class="car-info"><span class="pill">GRAND TOURER</span>
+                            <h3>McLaren GT</h3>
+                            <p class="muted">Automatic · 2 seats · Petrol</p>
+                            <div class="card-bottom">
+                                <div class="price">₹220,000 <span class="muted" style="font:400 .75rem Inter">/ day*</span>
+                                </div>
+                                <button class="btn small" data-book="rent" type="button">Rent Car ↗</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel rent-card" style="margin-top:17px">
+                        <img alt="Porsche Panamera Gts" src="images/porsche-panamera-gts.webp"/>
+                        <div class="car-info"><span class="pill">SPORT SEDAN</span>
+                            <h3>Porsche Panamera GTS</h3>
+                            <p class="muted">Automatic · 4 seats · Petrol</p>
+                            <div class="card-bottom">
+                                <div class="price">₹150,000 <span class="muted" style="font:400 .75rem Inter">/ day*</span>
+                                </div>
+                                <button class="btn small" data-book="rent" type="button">Rent Car ↗</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel rent-card" style="margin-top:17px">
+                        <img alt="Mclaren 750S" src="images/mclaren-750s.webp"/>
+                        <div class="car-info"><span class="pill">SUPERCAR</span>
+                            <h3>McLaren 750S</h3>
+                            <p class="muted">Automatic · 2 seats · Petrol</p>
+                            <div class="card-bottom">
+                                <div class="price">₹22,000 <span class="muted" style="font:400 .75rem Inter">/ day*</span>
+                                </div>
+                                <button class="btn small" data-book="rent" type="button">Rent Car ↗</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel rent-card" style="margin-top:17px">
+                        <img alt="Rolls Royce Phantom" src="images/rolls-royce-phantom.webp"/>
+                        <div class="car-info"><span class="pill">LUXURY SEDAN</span>
+                            <h3>Rolls-Royce Phantom</h3>
+                            <p class="muted">Automatic · 5 seats · Petrol</p>
+                            <div class="card-bottom">
+                                <div class="price">₹22,000 <span class="muted" style="font:400 .75rem Inter">/ day*</span>
+                                </div>
+                                <button class="btn small" data-book="rent" type="button">Rent Car ↗</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel rent-card" style="margin-top:17px">
+                        <img alt="Mercedes Maybach S680" src="images/mercedes-maybach-s680.webp"/>
+                        <div class="car-info"><span class="pill">LUXURY SEDAN</span>
+                            <h3>Mercedes-Maybach S-Class</h3>
+                            <p class="muted">Automatic · 4–5 seats · Petrol</p>
+                            <div class="card-bottom">
+                                <div class="price">₹22,000 <span class="muted" style="font:400 .75rem Inter">/ day*</span>
+                                </div>
+                                <button class="btn small" data-book="rent" type="button">Rent Car ↗</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="panel rent-card" style="margin-top:17px">
+                        <img alt="Bmw 7 Series" src="images/bmw-7-series.webp"/>
+                        <div class="car-info"><span class="pill">LUXURY SEDAN</span>
+                            <h3>BMW 7 Series</h3>
+                            <p class="muted">Automatic · 5 seats · Diesel</p>
+                            <div class="card-bottom">
+                                <div class="price">₹22,000 <span class="muted" style="font:400 .75rem Inter">/ day*</span>
+                                </div>
+                                <button class="btn small" data-book="rent" type="button">Rent Car ↗</button>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="notice">*Illustrative rental estimates only. Actual rates, deposits, insurance, driver options and availability must be confirmed with the rental provider.</p>
+                </div>
+            </section>
+        </main>
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <a class="logo" href="index.html">AUTO<span>VERSE</span></a>
+                        <p>Explore extraordinary cars. Discover performance, luxury and your next driving experience.</p>
+                    </div>
+                    <div>
+                        <h4>EXPLORE</h4>
+                        <a href="buy.html">Buy a car</a>
+                        <a href="rent.html">Rent a car</a>
+                    </div>
+                    <div>
+                        <h4>COMPANY</h4>
+                        <a href="about.html">About AutoVerse</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                    <div>
+                        <h4>CONNECT</h4>
+                        <p>autoverse784@gmail.com</p>
+                        <p>India · Online marketplace</p>
+                    </div>
+                </div>
+                <div class="copyright">
+                    © 2026 AutoVerse. Demo website concept. All rights reserved.
+                </div>
+            </div>
+        </footer>
+        <script src="storage.js"></script><script defer="" src="booking.js"></script>
+    </body>
+</html>
