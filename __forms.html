@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>AutoVerse Form Definitions</title></head>
+<body>
+<!-- Static form definitions for Netlify detection. Actual purchase and rental forms are created in booking.js. -->
+<form name="purchase" method="POST" data-netlify="true" hidden>
+  <input type="hidden" name="form-name" value="purchase">
+  <input name="reference"><input name="vehicle"><input name="price"><input name="customer"><input name="email"><input name="phone">
+</form>
+<form name="rental" method="POST" data-netlify="true" hidden>
+  <input type="hidden" name="form-name" value="rental">
+  <input name="reference"><input name="vehicle"><input name="price"><input name="customer"><input name="email"><input name="phone">
+  <input name="location"><input name="start"><input name="end"><input name="days">
+</form>
+<form name="contact" method="POST" data-netlify="true" hidden>
+  <input type="hidden" name="form-name" value="contact">
+  <input name="customer"><input name="email"><select name="topic"><option>General enquiry</option></select><textarea name="message"></textarea>
+</form>
+</body>
+</html>
