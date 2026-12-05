@@ -88,7 +88,8 @@
                 dialog.querySelector('button').onclick = () => dialog.close();
             }
             catch (err) {
-                alert('Request could not be submitted. Check your connection and Netlify Forms setup.');
+                alert('Request could not be submitted. ' + (err && err.message ? err.message : 'Check your connection and Netlify Forms setup.'));
+                console.error('AutoVerse form error:', err);
                 submit.disabled = false;
             }
         });
